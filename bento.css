@@ -402,6 +402,58 @@ body {
   border-radius: 16px;
 }
 
+.purchase-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #7460b6;
+  text-decoration: none;
+  transition: background 160ms ease, transform 160ms ease;
+}
+
+.coming-banner .purchase-pill {
+  flex: none;
+  gap: 12px;
+  padding: 15px 20px;
+  border: 0;
+  border-radius: 13px;
+  background: linear-gradient(135deg, #7760c3, #5f4aa8);
+  box-shadow: 0 9px 20px #6751b53b;
+  color: #fff;
+  font: 700 12px var(--sans);
+  letter-spacing: .1px;
+  white-space: nowrap;
+}
+
+.coming-banner .purchase-pill span {
+  color: #d6ffed;
+  font-size: 16px;
+  transition: transform 160ms ease;
+}
+
+.purchase-pill:hover {
+  transform: translateY(-2px);
+  background: linear-gradient(135deg, #8069d0, #674fb6);
+  box-shadow: 0 12px 24px #6751b550;
+}
+
+.purchase-pill:hover span {
+  transform: translate(2px, -2px);
+}
+
+.step-purchase-link {
+  display: inline-flex;
+  margin-top: 12px;
+  color: #7561b9;
+  font-size: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.step-purchase-link:hover {
+  text-decoration: underline;
+}
+
 .faq.section-pad {
   display: grid;
   grid-template-columns: repeat(12, minmax(0, 1fr));
@@ -718,5 +770,25 @@ body {
   .install-step:nth-child(3),
   .install-step:nth-child(4) {
     min-height: 0;
+  }
+}
+
+@media (max-width: 760px) {
+  .coming-banner {
+    flex-wrap: wrap;
+  }
+
+  .coming-banner > span:nth-child(2) {
+    flex: 1;
+  }
+
+  .purchase-pill {
+    margin-left: 37px;
+  }
+
+  .coming-banner .purchase-pill {
+    margin-top: 3px;
+    padding: 12px 15px;
+    font-size: 11px;
   }
 }
