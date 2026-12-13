@@ -1,0 +1,537 @@
+/* Minimal, cute palette inspired by MirrorCat's desktop app */
+:root {
+  --cute-ink: #35496f;
+  --cute-deep: #3f5487;
+  --cute-blue: #5e78ad;
+  --cute-sky: #a0cee6;
+  --cute-ice: #bfedf8;
+  --cute-paper: #f6fbfd;
+  --cute-line: #dcecf2;
+}
+
+body {
+  background: var(--cute-paper);
+  color: var(--cute-ink);
+}
+
+.topbar {
+  border-color: var(--cute-line);
+  background: #fff;
+  box-shadow: 0 5px 18px #47627d08;
+}
+
+.brand,
+.nav a,
+.footer > a:last-child {
+  color: var(--cute-ink);
+}
+
+.brand-light,
+.hero-copy h1 > span,
+.intro h2 span,
+.install h2 span,
+.faq h2 span,
+.closing-cta h2 span {
+  color: var(--cute-blue);
+}
+
+.brand img {
+  border: 1px solid #e6f1f5;
+  border-radius: 12px;
+}
+
+.nav a:hover,
+.footer > a:last-child:hover {
+  color: var(--cute-blue);
+}
+
+.nav .nav-cta {
+  border: 1px solid var(--cute-deep);
+  background: var(--cute-deep);
+  color: #fff;
+}
+
+.nav-cta span {
+  color: var(--cute-ice);
+}
+
+.hero-copy {
+  overflow: hidden;
+  border: 1px solid #d4e9f1;
+  background: linear-gradient(145deg, #e6f5fa, #d9eff7);
+  box-shadow: 0 12px 30px #5e78ad0a;
+}
+
+.hero-copy::after {
+  position: absolute;
+  right: -55px;
+  bottom: -82px;
+  width: 205px;
+  height: 205px;
+  border: 1px solid #8bb7d13b;
+  border-radius: 50%;
+  content: "";
+  pointer-events: none;
+}
+
+.hero-copy .eyebrow {
+  width: fit-content;
+  padding: 8px 12px;
+  border: 1px solid #d0e7f0;
+  border-radius: 999px;
+  background: #f4fbfd;
+  color: var(--cute-deep);
+  letter-spacing: 1px;
+}
+
+.live-dot,
+.status-pulse {
+  background: var(--cute-blue);
+  box-shadow: 0 0 0 4px #5e78ad1a;
+}
+
+.hero-copy h1 {
+  color: var(--cute-deep);
+  letter-spacing: -3.8px;
+}
+
+.hero-copy .hero-lede,
+.hero-copy .text-link {
+  color: #586d8d;
+}
+
+.hero-copy .button-primary {
+  border: 1px solid var(--cute-deep);
+  background: var(--cute-deep);
+  color: #fff;
+  box-shadow: 0 7px 16px #3f54871c;
+}
+
+.hero-copy .button-primary:hover {
+  background: #344a7b;
+  box-shadow: 0 10px 20px #3f548727;
+}
+
+.hero-copy .button-primary span,
+.lock-icon {
+  color: var(--cute-sky);
+}
+
+.hero-art {
+  border-color: #fff;
+  background: radial-gradient(ellipse at 48% 40%, #fff 0, #eff9fc 48%, #e3f3f8 100%);
+}
+
+.hero-art::before {
+  background: radial-gradient(circle, #bfe8f47a, transparent 72%);
+}
+
+.art-orbit,
+.privacy-orbit {
+  border-color: #9dc8dd75;
+}
+
+.art-window {
+  border-color: #fff;
+  background: #fff;
+  box-shadow: 0 18px 42px #597da51b, 0 3px 10px #597da50b;
+}
+
+.window-cat {
+  background: radial-gradient(ellipse at 50% 85%, #e6f4f8, transparent 66%);
+}
+
+.window-dots i:first-child {
+  background: #e9a8b3;
+}
+
+.window-caption > span:last-child,
+.art-star {
+  color: var(--cute-blue);
+}
+
+.star-three {
+  color: #a0cee6;
+}
+
+.key-float {
+  border-color: #e1edf2;
+  color: var(--cute-deep);
+  box-shadow: 0 6px 15px #53749514;
+}
+
+.section-kicker,
+.feature-index,
+.step-status,
+.privacy-label,
+.coming-pill {
+  letter-spacing: 1.15px;
+}
+
+.section-kicker {
+  color: #7c9bb2;
+}
+
+.intro h2,
+.install h2,
+.faq h2 {
+  color: var(--cute-deep);
+}
+
+.intro-text,
+.feature-card p,
+.install-step p,
+.faq-intro > p {
+  color: #647692;
+}
+
+.feature-card {
+  border: 1px solid var(--cute-line);
+  box-shadow: 0 5px 16px #47627d08;
+}
+
+.feature-card:hover {
+  box-shadow: 0 9px 22px #47627d12;
+}
+
+.feature-keys {
+  border-color: #d4e9f1;
+  background: #e7f5fa;
+}
+
+.feature-keys::after {
+  border-color: #79a9c533;
+}
+
+.feature-keys .keys-icon span {
+  border-color: #bad9e7;
+  background: #f8fcfd;
+  color: var(--cute-deep);
+  box-shadow: 0 3px 0 #d2e8f0;
+}
+
+.feature-keys .feature-index {
+  color: #6b8da7;
+}
+
+.feature-keys h3 {
+  color: var(--cute-deep);
+}
+
+.feature-keys p {
+  color: #607590;
+}
+
+.feature-eyes {
+  border-color: #deedf2;
+  background: #edf7fa;
+}
+
+.feature-coats {
+  border-color: #eee3ed;
+  background: #fbf3f8;
+}
+
+.keys-icon span {
+  color: var(--cute-deep);
+}
+
+.eyes-icon span {
+  background: #e1f0f6;
+  color: var(--cute-blue);
+}
+
+.eyes-icon i {
+  background: var(--cute-blue);
+  box-shadow: 25px 0 var(--cute-blue);
+}
+
+.pet-pair img {
+  filter: drop-shadow(0 3px 3px #3f548711);
+}
+
+.privacy.section-pad {
+  border-color: #d8eaf1;
+  background: linear-gradient(145deg, #e9f6fa, #e2f1f7);
+  box-shadow: 0 10px 30px #47627d0a;
+}
+
+.privacy:before {
+  background: #8cbad312;
+}
+
+.privacy h2,
+.privacy h2 span {
+  color: var(--cute-deep);
+}
+
+.kicker-light {
+  color: #6f91aa;
+}
+
+.privacy-heading > p {
+  color: #607590;
+}
+
+.privacy-visual {
+  border-color: #6683b344;
+  background: linear-gradient(145deg, #5e78ad, #3f5487 78%);
+}
+
+.privacy-glow {
+  background: #bfedf836;
+}
+
+.privacy-lock {
+  border-color: #d8f3fa78;
+  background: linear-gradient(145deg, #bfedf83b, #a0cee61a);
+  box-shadow: inset 0 0 34px #dff9ff16, 0 0 46px #bfedf81a;
+}
+
+.privacy-lock span {
+  color: #e3f9ff;
+}
+
+.privacy-orbit {
+  border-color: #bfedf84a;
+}
+
+.privacy-statement {
+  border-color: #d8f2fa42;
+  background: #486295;
+}
+
+.privacy-statement strong {
+  color: #fff;
+}
+
+.privacy-statement small,
+.privacy-label {
+  color: #d3e9f4;
+}
+
+.privacy-check {
+  background: #bfedf82e;
+  color: #d5f5ff;
+}
+
+.privacy-points article,
+.privacy-points article:nth-child(2),
+.privacy-points article:nth-child(3) {
+  border-color: #dcecf2;
+  background: #fff;
+}
+
+.point-num {
+  color: var(--cute-blue);
+}
+
+.privacy-points h3 {
+  color: var(--cute-deep);
+}
+
+.privacy-points p {
+  color: #647692;
+}
+
+.shortcut > span {
+  color: #7c93a9;
+}
+
+.shortcut kbd {
+  border-color: #d7e7ee;
+  background: #eef7fa;
+  color: var(--cute-deep);
+}
+
+.shortcut b {
+  color: #82a7be;
+}
+
+.shortcut small {
+  color: #7c93a9;
+}
+
+.install.section-pad {
+  border-color: #e0edf2;
+  background: #fff;
+  box-shadow: 0 8px 24px #47627d08;
+}
+
+.coming-banner {
+  border-color: #d8eaf1;
+  background: #eff8fb;
+}
+
+.coming-icon {
+  background: #deeff6;
+  color: var(--cute-blue);
+}
+
+.coming-banner strong {
+  color: var(--cute-deep);
+}
+
+.coming-banner small {
+  color: #657b94;
+}
+
+.coming-banner .purchase-pill {
+  border: 1px solid #344b7d;
+  background: linear-gradient(135deg, #5e78ad, #3f5487);
+  box-shadow: 0 7px 16px #3f548724;
+  color: #fff;
+}
+
+.coming-banner .purchase-pill:hover {
+  background: linear-gradient(135deg, #6b85bb, #465d91);
+  box-shadow: 0 10px 20px #3f548733;
+}
+
+.coming-banner .purchase-pill span {
+  color: var(--cute-ice);
+}
+
+.install-step,
+.install-step:nth-child(1),
+.install-step:nth-child(2),
+.install-step:nth-child(3),
+.install-step:nth-child(4) {
+  border-color: #dfedf2;
+  background: #f9fcfd;
+}
+
+.install-step:nth-child(1) {
+  background: #edf7fa;
+}
+
+.install-step:nth-child(2) {
+  background: #fff7f9;
+  border-color: #f0e5eb;
+}
+
+.install-step:nth-child(3) {
+  background: #eef8f5;
+  border-color: #deeee7;
+}
+
+.install-step:nth-child(4) {
+  background: #e9f2f8;
+  border-color: #d9e8f0;
+}
+
+.install-step:nth-child(4) h3 {
+  color: var(--cute-deep);
+}
+
+.install-step:nth-child(4) p {
+  color: #647692;
+}
+
+.install-step:nth-child(4) .step-number,
+.install-step:nth-child(4) .step-mark {
+  color: var(--cute-blue);
+}
+
+.install-step:nth-child(4) .step-status {
+  color: #7792a8;
+}
+
+.step-number,
+.step-purchase-link {
+  color: var(--cute-blue);
+}
+
+.install-step code {
+  background: #e9f3f7;
+  color: var(--cute-deep);
+}
+
+.smartscreen-note {
+  color: #70849b;
+}
+
+.smartscreen-note span {
+  background: #e8f3f7;
+  color: var(--cute-blue);
+}
+
+.faq-intro {
+  border: 1px solid #d8eaf1;
+  background: #e8f5f9;
+}
+
+.faq-list .faq-item {
+  border-color: #e0edf2;
+  background: #fff;
+}
+
+.faq-item summary {
+  color: var(--cute-deep);
+}
+
+.faq-item summary i {
+  border-color: #dcebf1;
+}
+
+.faq-item summary i:before,
+.faq-item summary i:after {
+  background: var(--cute-blue);
+}
+
+.faq-answer {
+  color: #647692;
+}
+
+.faq-answer kbd {
+  border-color: #d7e7ee;
+  background: #eef7fa;
+  color: var(--cute-deep);
+}
+
+.closing-cta {
+  background: linear-gradient(130deg, #5e78ad, #3f5487);
+}
+
+.closing-cta:before,
+.closing-cta:after {
+  border-color: #e0f6ff35;
+}
+
+.closing-cta h2 span {
+  color: #c9eefa;
+}
+
+.button-light {
+  border: 1px solid #e9f6fb;
+  background: #f8fcfd;
+  color: var(--cute-deep);
+  box-shadow: 0 6px 14px #243f6921;
+}
+
+.button-light span {
+  color: var(--cute-blue);
+}
+
+.closing-cat {
+  filter: drop-shadow(0 0 20px #bfedf85c);
+}
+
+.footer {
+  border-color: #e0edf2;
+  background: #fff;
+}
+
+.footer-heart {
+  color: #dc8da4;
+}
+
+@media (max-width: 760px) {
+  .hero-copy h1 {
+    letter-spacing: -3.2px;
+  }
+
+  .feature-keys .feature-icon {
+    right: 22px;
+  }
+}
