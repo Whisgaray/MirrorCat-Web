@@ -535,3 +535,138 @@ body {
     right: 22px;
   }
 }
+
+.contact.section-pad {
+  padding-top: 28px;
+  padding-bottom: 28px;
+}
+
+.contact-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: 30px;
+  padding: 30px 34px;
+  border: 1px solid #dcecf2;
+  border-radius: 24px;
+  background: linear-gradient(135deg, #e8f5fa, #f2f9fb);
+  box-shadow: 0 6px 18px #47627d08;
+}
+
+.contact-copy h2 {
+  margin: 0;
+  color: var(--cute-deep);
+  font: 700 clamp(25px, 3vw, 34px)/1.2 var(--display);
+  letter-spacing: -1.6px;
+}
+
+.contact-copy h2 span {
+  color: var(--cute-blue);
+}
+
+.contact-copy p {
+  max-width: 380px;
+  margin: 11px 0 0;
+  color: #647692;
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 11px;
+}
+
+.contact-button {
+  display: grid;
+  min-width: 0;
+  grid-template-columns: 38px minmax(0, 1fr) 18px;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 12px;
+  border: 1px solid #d9eaf1;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--cute-deep);
+  text-decoration: none;
+  box-shadow: 0 4px 12px #47627d08;
+  transition: transform 170ms ease, box-shadow 170ms ease, border-color 170ms ease;
+}
+
+.contact-button:hover {
+  transform: translateY(-2px);
+  border-color: #b8d8e7;
+  box-shadow: 0 9px 18px #47627d15;
+}
+
+.contact-instagram .contact-icon {
+  background: #f8edf4;
+  color: #ad668a;
+}
+
+.contact-email .contact-icon {
+  background: #e8f4f8;
+  color: var(--cute-blue);
+}
+
+.contact-icon {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  place-items: center;
+  border-radius: 12px;
+}
+
+.contact-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.contact-text {
+  min-width: 0;
+}
+
+.contact-text strong,
+.contact-text small {
+  display: block;
+}
+
+.contact-text strong {
+  color: var(--cute-deep);
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.contact-text small {
+  overflow-wrap: anywhere;
+  margin-top: 4px;
+  color: #72859c;
+  font-size: 9px;
+}
+
+.contact-arrow {
+  align-self: start;
+  color: #89a9bf;
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+  .contact.section-pad {
+    padding-top: 20px;
+    padding-bottom: 20px;
+  }
+
+  .contact-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 19px;
+    padding: 24px 21px;
+    border-radius: 22px;
+  }
+}
+
+@media (max-width: 440px) {
+  .contact-actions {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

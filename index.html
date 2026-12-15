@@ -13,6 +13,7 @@
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="bento.css" />
     <link rel="stylesheet" href="cute.css" />
+    <link rel="stylesheet" href="showcase.css" />
   </head>
   <body>
     <div class="site-shell">
@@ -24,9 +25,11 @@
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Abrir menú"><span></span><span></span></button>
         <nav class="nav" id="site-nav" aria-label="Navegación principal">
           <a href="#conoce">Conoce MirrorCat</a>
-          <a href="#instalacion">Instalación</a>
+          <a href="#personajes">Personajes</a>
           <a href="#privacidad">Privacidad</a>
+          <a href="#instalacion">Instalación</a>
           <a href="#preguntas">Preguntas</a>
+          <a href="#contacto">Contacto</a>
           <a class="nav-cta" href="https://whisgaray.gumroad.com/l/noppg" target="_blank" rel="noopener noreferrer">Comprar MirrorCat <span>↗</span></a>
         </nav>
       </header>
@@ -70,9 +73,230 @@
           </div>
         </section>
 
+        <section class="showcase section-pad" id="personajes">
+          <div class="showcase-head">
+            <div>
+              <div class="section-kicker">02 / VISUALIZA LOS PERSONAJES</div>
+              <h2>Elige tu favorito.<br /><span>Clásicos y holográficos.</span></h2>
+            </div>
+            <div class="showcase-meta">
+              <p>Desliza el selector horizontal para explorar una muestra de las cartas coleccionables de MirrorCat. Pasa el cursor sobre las tarjetas para ver su efecto 3D y el brillo cromado.</p>
+              <div class="showcase-pills" aria-label="Resumen de la vista previa">
+                <span class="sc-pill">3 Clásicos</span>
+                <span class="sc-pill sc-pill-holo">2 Holográficos</span>
+                <span class="sc-pill sc-pill-muted">Solo visualización</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="showcase-deck-panel">
+            <div class="showcase-deck-top">
+              <span class="deck-caption-badge"><i class="status-pulse"></i> Vista previa del selector de pelajes</span>
+              <span class="deck-count-note">+25 pelajes y editor personalizado dentro de la app</span>
+            </div>
+
+            <div class="showcase-carousel" id="showcaseCarousel" tabindex="0" role="region" aria-roledescription="carrusel" aria-label="Visualización horizontal de personajes de MirrorCat">
+              <button class="sc-nav-btn sc-nav-prev" id="scPrevBtn" type="button" aria-label="Ver personaje anterior">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+              </button>
+
+              <div class="sc-stage" id="scStage">
+                <!-- Card 0: Classic 1 — Ragdoll Azul -->
+                <article class="sc-card" data-idx="0" data-rarity="Clásico" data-name="Ragdoll Azul"
+                  style="--sc-frame:#D4DFEE; --sc-head-bg:#D4DFEE; --sc-head-fg:#2F3D4F; --sc-art-top:#DFE8F7; --sc-art-bot:#F4EFE8; --sc-glow:#9FC4F5;">
+                  <div class="sc-card-tilt">
+                    <div class="sc-card-inner">
+                      <div class="sc-card-sheen" aria-hidden="true"></div>
+                      <header class="sc-card-head">
+                        <span class="sc-species-ico" aria-hidden="true"><svg viewBox="0 0 28 24" fill="currentColor"><path d="M5.2 2.4c-.9-.4-1.8.4-1.7 1.4l.7 6.1C3.4 11.4 3 13 3 14.7 3 19.6 7.8 23 14 23s11-3.4 11-8.3c0-1.7-.4-3.3-1.2-4.8l.7-6.1c.1-1-.8-1.8-1.7-1.4l-5.3 2.5A13 13 0 0 0 14 4.4c-1.2 0-2.4.2-3.5.5L5.2 2.4z"/></svg></span>
+                        <span class="sc-card-title">Ragdoll Azul</span>
+                      </header>
+                      <div class="sc-card-art">
+                        <span class="sc-rarity-tag">CLÁSICO</span>
+                        <img src="assets/card-ragdoll.png" alt="Modelo 3D Ragdoll Azul de MirrorCat" draggable="false" />
+                      </div>
+                      <div class="sc-card-lore">
+                        <span class="sc-badge" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#EAF2FB"/><path d="M18 7v22M8.5 12.5l19 11M27.5 12.5l-19 11" stroke="#569EE8" stroke-width="2.2" stroke-linecap="round"/><circle cx="18" cy="18" r="3" fill="#FFF" stroke="#569EE8" stroke-width="1.8"/></svg></span>
+                        <p class="sc-card-desc">Pelaje sedoso con antifaz azulado y mirada zafiro muy serena.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 1: Classic 2 — Ganutria Clásica -->
+                <article class="sc-card" data-idx="1" data-rarity="Clásico" data-name="Ganutria Clásica"
+                  style="--sc-frame:#E8C9A6; --sc-head-bg:#E8C9A6; --sc-head-fg:#4E3320; --sc-art-top:#DCEFF7; --sc-art-bot:#F7EBDD; --sc-glow:#9FD4EE;">
+                  <div class="sc-card-tilt">
+                    <div class="sc-card-inner">
+                      <div class="sc-card-sheen" aria-hidden="true"></div>
+                      <header class="sc-card-head">
+                        <span class="sc-species-ico" aria-hidden="true"><svg viewBox="0 0 28 24" fill="currentColor"><path d="M6.4 5.2a3.3 3.3 0 1 0-2.2 5.4c-.3 1-.5 2-.5 3.1C3.7 19 8.2 22.8 14 22.8S24.3 19 24.3 13.7c0-1.1-.2-2.1-.5-3.1a3.3 3.3 0 1 0-2.2-5.4 12.2 12.2 0 0 0-7.6-2.1c-2.9 0-5.5.8-7.6 2.1z"/></svg></span>
+                        <span class="sc-card-title">Ganutria Clásica</span>
+                      </header>
+                      <div class="sc-card-art">
+                        <span class="sc-rarity-tag">CLÁSICO</span>
+                        <img src="assets/card-ganutria.png" alt="Modelo 3D Ganutria Clásica de MirrorCat" draggable="false" />
+                      </div>
+                      <div class="sc-card-lore">
+                        <span class="sc-badge" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#E4F2F8"/><path d="M6 20c3-2.5 6-2.5 9 0s6 2.5 9 0 4.5-2 6 0v6H6v-6z" fill="#5CA8D6"/><path d="M7 15.5c3-2 6-2 9 0s6 2 9 0 4-1.5 5 0" stroke="#85C7EB" stroke-width="2.2" stroke-linecap="round"/><circle cx="12" cy="11" r="2" fill="#A87954"/></svg></span>
+                        <p class="sc-card-desc">Nutria adorable de río con carita crema ondulada y mejillas suaves.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 2 (Default Center): Classic 3 — Miel Crema -->
+                <article class="sc-card" data-idx="2" data-rarity="Clásico" data-name="Miel Crema"
+                  style="--sc-frame:#F9D6A5; --sc-head-bg:#F9D6A5; --sc-head-fg:#4D2E1B; --sc-art-top:#E7E2F7; --sc-art-bot:#FBEBD6; --sc-glow:#FFD69E;">
+                  <div class="sc-card-tilt">
+                    <div class="sc-card-inner">
+                      <div class="sc-card-sheen" aria-hidden="true"></div>
+                      <header class="sc-card-head">
+                        <span class="sc-species-ico" aria-hidden="true"><svg viewBox="0 0 28 24" fill="currentColor"><path d="M5.2 2.4c-.9-.4-1.8.4-1.7 1.4l.7 6.1C3.4 11.4 3 13 3 14.7 3 19.6 7.8 23 14 23s11-3.4 11-8.3c0-1.7-.4-3.3-1.2-4.8l.7-6.1c.1-1-.8-1.8-1.7-1.4l-5.3 2.5A13 13 0 0 0 14 4.4c-1.2 0-2.4.2-3.5.5L5.2 2.4z"/></svg></span>
+                        <span class="sc-card-title">Miel Crema</span>
+                      </header>
+                      <div class="sc-card-art">
+                        <span class="sc-rarity-tag">CLÁSICO</span>
+                        <img src="assets/card-miel.png" alt="Modelo 3D Miel Crema de MirrorCat" draggable="false" />
+                      </div>
+                      <div class="sc-card-lore">
+                        <span class="sc-badge" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#FFF3DC"/><path d="M11 16c0-2.5 2.5-4 7-4s7 1.5 7 4v8c0 3.2-2.8 5.2-7 5.2s-7-2-7-5.2v-8z" fill="#E89D46"/><ellipse cx="18" cy="14" rx="5.5" ry="2.5" fill="#F8C87A"/><path d="M13 14c1 2.2 3.2 2.6 5 1.8 1.8.8 4 .4 5-1.8" stroke="#FFF4D8" stroke-width="1.8" stroke-linecap="round"/><circle cx="15" cy="21" r="1.4" fill="#FFF7E2" opacity=".75"/></svg></span>
+                        <p class="sc-card-desc">Diseño original de MirrorCat en tonos miel y crema con rayitas suaves.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 3: Holographic 1 — MirrorCat Cósmico -->
+                <article class="sc-card is-holo is-dark" data-idx="3" data-holo="void" data-rarity="Holográfica" data-name="MirrorCat Cósmico"
+                  style="--sc-frame:#8D68E8; --sc-head-bg:#3D296E; --sc-head-fg:#F6EEFF; --sc-art-top:#211640; --sc-art-bot:#392566; --sc-glow:#B585FF;">
+                  <div class="sc-card-tilt">
+                    <div class="sc-card-inner">
+                      <div class="sc-card-sheen" aria-hidden="true"></div>
+                      <div class="sc-holo-foil" aria-hidden="true"></div>
+                      <div class="sc-holo-glare" aria-hidden="true"></div>
+                      <header class="sc-card-head">
+                        <span class="sc-species-ico" aria-hidden="true"><svg viewBox="0 0 28 24" fill="currentColor"><path d="M5.2 2.4c-.9-.4-1.8.4-1.7 1.4l.7 6.1C3.4 11.4 3 13 3 14.7 3 19.6 7.8 23 14 23s11-3.4 11-8.3c0-1.7-.4-3.3-1.2-4.8l.7-6.1c.1-1-.8-1.8-1.7-1.4l-5.3 2.5A13 13 0 0 0 14 4.4c-1.2 0-2.4.2-3.5.5L5.2 2.4z"/></svg></span>
+                        <span class="sc-card-title">MirrorCat Cósmico</span>
+                      </header>
+                      <div class="sc-card-art">
+                        <span class="sc-rarity-tag is-holo-tag">HOLO</span>
+                        <img src="assets/card-cosmico.png" alt="Modelo 3D Holográfico MirrorCat Cósmico" draggable="false" />
+                      </div>
+                      <div class="sc-card-lore">
+                        <span class="sc-badge" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#1E1638"/><circle cx="18" cy="18" r="8" fill="#6F42C1"/><ellipse cx="18" cy="18" rx="13" ry="4.5" transform="rotate(-24 18 18)" stroke="#FF4D4D" stroke-width="2"/><circle cx="10" cy="10" r="1.5" fill="#FFF"/><circle cx="27" cy="25" r="1.3" fill="#FF8A8A"/></svg></span>
+                        <p class="sc-card-desc">Nacido del vacío estelar: pelaje nocturno con ojos carmesí y constelaciones vivas.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+
+                <!-- Card 4: Holographic 2 — Eclipse Solar -->
+                <article class="sc-card is-holo is-dark" data-idx="4" data-holo="eclipse" data-rarity="Holográfica" data-name="Eclipse Solar"
+                  style="--sc-frame:#FF9057; --sc-head-bg:#4D2722; --sc-head-fg:#FFE6CE; --sc-art-top:#261A2E; --sc-art-bot:#4A2B2C; --sc-glow:#FF9057;">
+                  <div class="sc-card-tilt">
+                    <div class="sc-card-inner">
+                      <div class="sc-card-sheen" aria-hidden="true"></div>
+                      <div class="sc-holo-foil" aria-hidden="true"></div>
+                      <div class="sc-holo-glare" aria-hidden="true"></div>
+                      <header class="sc-card-head">
+                        <span class="sc-species-ico" aria-hidden="true"><svg viewBox="0 0 28 24" fill="currentColor"><path d="M5.2 2.4c-.9-.4-1.8.4-1.7 1.4l.7 6.1C3.4 11.4 3 13 3 14.7 3 19.6 7.8 23 14 23s11-3.4 11-8.3c0-1.7-.4-3.3-1.2-4.8l.7-6.1c.1-1-.8-1.8-1.7-1.4l-5.3 2.5A13 13 0 0 0 14 4.4c-1.2 0-2.4.2-3.5.5L5.2 2.4z"/></svg></span>
+                        <span class="sc-card-title">Eclipse Solar</span>
+                      </header>
+                      <div class="sc-card-art">
+                        <span class="sc-rarity-tag is-holo-tag is-eclipse-tag">HOLO</span>
+                        <img src="assets/card-eclipse.png" alt="Modelo 3D Holográfico Eclipse Solar de MirrorCat" draggable="false" />
+                      </div>
+                      <div class="sc-card-lore">
+                        <span class="sc-badge" aria-hidden="true"><svg viewBox="0 0 36 36" fill="none"><rect width="36" height="36" rx="9" fill="#231826"/><circle cx="18" cy="18" r="9" fill="#FF7A3D"/><circle cx="19.5" cy="17" r="7.4" fill="#120C18"/><circle cx="11" cy="11" r="1.4" fill="#FFB52E"/></svg></span>
+                        <p class="sc-card-desc">Inspirado en la corona ardiente de un eclipse con máscara obsidiana.</p>
+                      </div>
+                    </div>
+                  </div>
+                </article>
+              </div>
+
+              <button class="sc-nav-btn sc-nav-next" id="scNextBtn" type="button" aria-label="Ver siguiente personaje">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+              </button>
+            </div>
+
+            <div class="showcase-deck-foot">
+              <div class="sc-dots" id="scDots" role="tablist" aria-label="Elegir tarjeta en vista previa">
+                <button type="button" class="sc-dot" data-dot="0" aria-label="Ragdoll Azul"></button>
+                <button type="button" class="sc-dot" data-dot="1" aria-label="Ganutria Clásica"></button>
+                <button type="button" class="sc-dot is-active" data-dot="2" aria-label="Miel Crema"></button>
+                <button type="button" class="sc-dot is-holo-dot" data-dot="3" aria-label="MirrorCat Cósmico"></button>
+                <button type="button" class="sc-dot is-eclipse-dot" data-dot="4" aria-label="Eclipse Solar"></button>
+              </div>
+              <div class="sc-status-line" id="scStatusLine">3 / 5 · Miel Crema · Clásico</div>
+            </div>
+          </div>
+
+          <div class="discover-grid">
+            <article class="discover-card discover-wardrobe">
+              <div class="discover-copy">
+                <div class="feature-index">VESTIDOR 3D · 14 ACCESORIOS</div>
+                <h3>Combina gorros, lentes, bufandas y edición Navidad</h3>
+                <p>Viste al gato o a Ganutria con accesorios 3D que se mueven con cada giro de cabeza. Mezcla gorro navideño, bufanda tejida, audífonos, lentes redondos, corona o bolsos al mismo tiempo.</p>
+                <div class="discover-chips">
+                  <span>Gorro navideño</span>
+                  <span>Bufanda navideña</span>
+                  <span>Audífonos</span>
+                  <span>Lentes</span>
+                  <span>Corona</span>
+                  <span>Gorro dormir</span>
+                  <span>Bolso</span>
+                </div>
+              </div>
+              <div class="discover-duo" aria-label="Muestra de accesorios 3D en Gato y Ganutria">
+                <figure class="duo-frame duo-festive">
+                  <img src="assets/promo-christmas.png" alt="Gato MirrorCat con gorro navideño, bufanda navideña y lentes redondos" />
+                  <figcaption>Set Navidad</figcaption>
+                </figure>
+                <figure class="duo-frame duo-cozy">
+                  <img src="assets/promo-accessories.png" alt="Ganutria con audífonos, lentes redondos y bufanda" />
+                  <figcaption>Look diario</figcaption>
+                </figure>
+              </div>
+            </article>
+
+            <article class="discover-card discover-reactions">
+              <div class="feature-index">ANIMACIONES Y REACCIONES</div>
+              <h3>Reacciones vivas, caricias y Modo Frenesí</h3>
+              <p>Acaricia a tu mascota, mándala a dormir una siesta, mírala bostezar cuando descansas o acelera tu escritura para encender chispas de Frenesí Cósmico alrededor de tu escritorio.</p>
+              <ul class="discover-list">
+                <li><strong>Acabado artístico:</strong> textura estilo acuarela suave con contornos definidos.</li>
+                <li><strong>Teclado y mouse 3D:</strong> elige los colores exactos de tu setup.</li>
+              </ul>
+            </article>
+
+            <article class="discover-card discover-menu">
+              <div class="feature-index">MENÚ MODERNO · SIMPLE O COMPLETO</div>
+              <h3>Sin agobios: tú eliges cuánto personalizar</h3>
+              <p>Usa el <strong>Modo Simple</strong> para cambiar de personaje y accesorios en dos clics, o abre el <strong>Modo Completo</strong> para crear tu propio pelaje, ajustar proporciones, inclinación de ojos y transparencia.</p>
+              <div class="spec-badges spec-badges-soft">
+                <div><strong>Modo Simple</strong><span>Rápido, limpio y sin distracciones</span></div>
+                <div><strong>Modo Completo</strong><span>Editor de pelajes, proporciones y setup</span></div>
+              </div>
+            </article>
+
+            <article class="discover-card discover-specs">
+              <div class="feature-index">PENSADO PARA TU DÍA A DÍA</div>
+              <h3>Ligero, discreto y listo para Windows</h3>
+              <div class="spec-badges">
+                <div><strong>2 especies</strong><span>Gato y Ganutria</span></div>
+                <div><strong>25+ pelajes</strong><span>Clásicos, holo y creador</span></div>
+                <div><strong>ES / EN</strong><span>Interfaz bilingüe</span></div>
+                <div><strong>Bajo consumo</strong><span>Modo rendimiento incluido</span></div>
+              </div>
+            </article>
+          </div>
+        </section>
+
         <section class="privacy section-pad" id="privacidad">
           <div class="privacy-heading">
-            <div><div class="section-kicker kicker-light">02 / TU PRIVACIDAD IMPORTA</div><h2>Lo que escribes<br /><span>se queda contigo.</span></h2></div>
+            <div><div class="section-kicker kicker-light">03 / TU PRIVACIDAD IMPORTA</div><h2>Lo que escribes<br /><span>se queda contigo.</span></h2></div>
             <p>MirrorCat observa una pulsación solo para animar a tu mascota. No necesita guardar lo que escribes para acompañarte.</p>
           </div>
           <div class="privacy-layout">
@@ -93,7 +317,7 @@
         </section>
 
         <section class="install section-pad" id="instalacion">
-          <div class="install-head"><div><div class="section-kicker">03 / LISTO EN UNOS MINUTOS</div><h2>Cuatro pasos<br /><span>para conocer a tus mascotas.</span></h2></div><p>La instalación es breve. Sigue las indicaciones y en poco tiempo MirrorCat estará en tu escritorio.</p></div>
+          <div class="install-head"><div><div class="section-kicker">04 / LISTO EN UNOS MINUTOS</div><h2>Cuatro pasos<br /><span>para conocer a tus mascotas.</span></h2></div><p>La instalación es breve. Sigue las indicaciones y en poco tiempo MirrorCat estará en tu escritorio.</p></div>
           <div class="coming-banner"><span class="coming-icon">✦</span><span><strong>MirrorCat ya está disponible.</strong><small>Compra la app en Gumroad y descarga el instalador para Windows.</small></span><a class="coming-pill purchase-pill" href="https://whisgaray.gumroad.com/l/noppg" target="_blank" rel="noopener noreferrer">Comprar y descargar <span aria-hidden="true">↗</span></a></div>
           <div class="install-steps">
             <article class="install-step"><div class="step-top"><span class="step-number">01</span><span class="step-mark">↗</span></div><h3>Compra y descarga</h3><p>Entra a la página de compra de MirrorCat y completa tu compra. Después podrás descargar el instalador <code>MirrorCat-Setup.exe</code>.</p><a class="step-purchase-link" href="https://whisgaray.gumroad.com/l/noppg" target="_blank" rel="noopener noreferrer">Ir a la página de compra ↗</a><span class="step-status">DISPONIBLE EN GUMROAD</span></article>
@@ -105,7 +329,7 @@
         </section>
 
         <section class="faq section-pad" id="preguntas">
-          <div class="faq-intro"><div class="section-kicker">04 / TRANQUILIDAD ANTES DE INSTALAR</div><h2>Preguntas<br /><span>frecuentes.</span></h2><p>Respuestas claras sobre seguridad, avisos de Windows y el funcionamiento de MirrorCat.</p><div class="faq-cat"><img src="assets/logo-menu.png" alt="Gato negro de MirrorCat apoyado en un teclado" /></div></div>
+          <div class="faq-intro"><div class="section-kicker">05 / TRANQUILIDAD ANTES DE INSTALAR</div><h2>Preguntas<br /><span>frecuentes.</span></h2><p>Respuestas claras sobre seguridad, avisos de Windows y el funcionamiento de MirrorCat.</p><div class="faq-cat"><img src="assets/logo-menu.png" alt="Gato negro de MirrorCat apoyado en un teclado" /></div></div>
           <div class="faq-list">
             <details class="faq-item" open><summary><span>¿Por qué Windows muestra «Windows protegió tu PC» o «Editor desconocido»?</span><i></i></summary><div class="faq-answer"><p>Ese aviso de Microsoft Defender SmartScreen no confirma por sí solo que un archivo contenga un virus. Puede aparecer con aplicaciones nuevas o independientes que aún no tienen una reputación de descarga amplia o un certificado de firma comercial.</p><p>Continúa únicamente si descargaste el instalador desde la página oficial de compra de MirrorCat. Si no reconoces el origen, cancela la instalación.</p></div></details>
             <details class="faq-item"><summary><span>¿MirrorCat contiene virus, malware o programas ocultos?</span><i></i></summary><div class="faq-answer"><p>MirrorCat es una aplicación independiente, sin anuncios invasivos, rastreadores ocultos ni software de terceros no deseado. Si quieres comprobar el archivo, puedes analizar el instalador con un servicio público como VirusTotal antes de ejecutarlo.</p></div></details>
@@ -114,7 +338,29 @@
           </div>
         </section>
 
-        <section class="closing-cta"><div class="closing-stars">✦ <span>·</span> ✧ <span>·</span> ✦</div><p class="section-kicker kicker-light">MASCOTAS PARA ACOMPAÑARTE</p><h2>Un escritorio más<br /><span>tuyo que nunca.</span></h2><p>MirrorCat está en desarrollo. Muy pronto podrás elegir a tus compañeros de escritorio.</p><a href="#instalacion" class="button button-light">Conocer la instalación <span>↑</span></a><img src="assets/void-cat.png" alt="" class="closing-cat" /></section>
+        <section class="closing-cta"><div class="closing-stars">✦ <span>·</span> ✧ <span>·</span> ✦</div><p class="section-kicker kicker-light">MASCOTAS PARA ACOMPAÑARTE</p><h2>Un escritorio más<br /><span>tuyo que nunca.</span></h2><p>Elige entre el gato o Ganutria, personaliza sus accesorios y dale vida a tu escritorio.</p><a href="#instalacion" class="button button-light">Conocer la instalación <span>↑</span></a><img src="assets/void-cat.png" alt="" class="closing-cat" /></section>
+
+        <section class="contact section-pad" id="contacto" aria-labelledby="contact-title">
+          <div class="contact-card">
+            <div class="contact-copy">
+              <div class="section-kicker">06 / CONTACTO</div>
+              <h2 id="contact-title">¿Hablamos?<br /><span>Nos encantará saludarte.</span></h2>
+              <p>¿Tienes una pregunta o quieres compartir una idea? Escríbenos por aquí.</p>
+            </div>
+            <div class="contact-actions">
+              <a class="contact-button contact-instagram" href="https://www.instagram.com/whisgaray?avpt=cHExcG95dGY0czdi" target="_blank" rel="noopener noreferrer" aria-label="Contactar por Instagram, abre en una pestaña nueva">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.7" cy="6.5" r=".9" fill="currentColor" stroke="none"/></svg></span>
+                <span class="contact-text"><strong>Instagram</strong><small>@whisgaray</small></span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+              <a class="contact-button contact-email" href="mailto:whisgarayoficial@gmail.com" aria-label="Enviar correo a whisgarayoficial@gmail.com">
+                <span class="contact-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></span>
+                <span class="contact-text"><strong>Correo</strong><small>whisgarayoficial@gmail.com</small></span>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer class="footer"><a class="brand footer-brand" href="#inicio"><img src="assets/app-icon.png" alt="" /><span>Mirror<span class="brand-light">Cat</span><i>®</i></span></a><span>Mascotas de escritorio, hechas con cariño. <span class="footer-heart">♥</span></span><a href="#privacidad">Tu privacidad importa ↑</a></footer>
