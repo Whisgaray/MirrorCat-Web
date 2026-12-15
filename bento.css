@@ -402,7 +402,7 @@ body {
   border-radius: 16px;
 }
 
-.purchase-pill {
+.download-pill {
   display: inline-flex;
   align-items: center;
   gap: 6px;
@@ -411,7 +411,8 @@ body {
   transition: background 160ms ease, transform 160ms ease;
 }
 
-.coming-banner .purchase-pill {
+.coming-banner .download-pill,
+.coming-banner .donation-pill {
   flex: none;
   gap: 12px;
   padding: 15px 20px;
@@ -425,23 +426,24 @@ body {
   white-space: nowrap;
 }
 
-.coming-banner .purchase-pill span {
+.coming-banner .download-pill > span,
+.coming-banner .donation-pill > span:last-child {
   color: #d6ffed;
   font-size: 16px;
   transition: transform 160ms ease;
 }
 
-.purchase-pill:hover {
+.download-pill:hover {
   transform: translateY(-2px);
   background: linear-gradient(135deg, #8069d0, #674fb6);
   box-shadow: 0 12px 24px #6751b550;
 }
 
-.purchase-pill:hover span {
+.download-pill:hover span {
   transform: translate(2px, -2px);
 }
 
-.step-purchase-link {
+.step-download-link {
   display: inline-flex;
   margin-top: 12px;
   color: #7561b9;
@@ -450,7 +452,7 @@ body {
   text-decoration: none;
 }
 
-.step-purchase-link:hover {
+.step-download-link:hover {
   text-decoration: underline;
 }
 
@@ -782,11 +784,12 @@ body {
     flex: 1;
   }
 
-  .purchase-pill {
+  .download-pill {
     margin-left: 37px;
   }
 
-  .coming-banner .purchase-pill {
+  .coming-banner .download-pill,
+  .coming-banner .donation-pill {
     margin-top: 3px;
     padding: 12px 15px;
     font-size: 11px;

@@ -376,19 +376,19 @@ body {
   color: #657b94;
 }
 
-.coming-banner .purchase-pill {
+.coming-banner .download-pill {
   border: 1px solid #344b7d;
   background: linear-gradient(135deg, #5e78ad, #3f5487);
   box-shadow: 0 7px 16px #3f548724;
   color: #fff;
 }
 
-.coming-banner .purchase-pill:hover {
+.coming-banner .download-pill:hover {
   background: linear-gradient(135deg, #6b85bb, #465d91);
   box-shadow: 0 10px 20px #3f548733;
 }
 
-.coming-banner .purchase-pill span {
+.coming-banner .download-pill > span {
   color: var(--cute-ice);
 }
 
@@ -438,7 +438,7 @@ body {
 }
 
 .step-number,
-.step-purchase-link {
+.step-download-link {
   color: var(--cute-blue);
 }
 
@@ -651,7 +651,68 @@ body {
   font-size: 13px;
 }
 
+.coming-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-left: auto;
+}
+
+.coming-actions .coming-pill {
+  margin-left: 0;
+}
+
+.coming-banner .donation-pill {
+  display: inline-flex;
+  min-height: 46px;
+  justify-content: center;
+  gap: 10px;
+  padding: 8px 13px;
+  border: 1px solid #e9d7b0;
+  background: #fff8e9;
+  box-shadow: 0 5px 14px #9a76221a;
+  color: #705536;
+  font: 700 11px var(--sans);
+  letter-spacing: 0;
+  text-align: left;
+  cursor: not-allowed;
+  opacity: .82;
+}
+
+.donation-copy {
+  display: grid;
+  gap: 3px;
+}
+
+.donation-copy small {
+  margin: 0;
+  color: #9b805b;
+  font: 500 8px var(--mono);
+  letter-spacing: .4px;
+}
+
+.coming-banner .donation-pill > span:last-child {
+  color: #b68267;
+  font-size: 19px;
+}
+
 @media (max-width: 760px) {
+  .coming-actions {
+    width: calc(100% - 37px);
+    justify-content: flex-start;
+    margin: 4px 0 0 37px;
+  }
+
+  .coming-actions .coming-pill {
+    display: inline-flex;
+    min-height: 40px;
+    margin-top: 0;
+    padding: 10px 12px;
+    font-size: 10px;
+  }
+
   .contact.section-pad {
     padding-top: 20px;
     padding-bottom: 20px;
