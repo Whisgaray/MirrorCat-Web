@@ -221,3 +221,116 @@ if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-mot
   window.addEventListener('resize', () => layout(0));
   layout(0);
 })();
+
+// ── Automatic Direct Download from Latest GitHub Release (No Redirect) ───────
+(function initDirectDownload() {
+  const REPO = 'Whisgaray/MirrorCat';
+  const CACHE_KEY = 'mirrorcat_latest_release_v1';
+  const CACHE_TTL_MS = 10 * 60 * 1000;
+  const FALLBACK = {
+    version: 'v1.22.1',
+    fileName: 'MirrorCat-Setup-1.22.1.exe',
+    url: 'https://github.com/Whisgaray/MirrorCat/releases/download/1.22.1/MirrorCat-Setup-1.22.1.exe',
+  };
+
+  const links = Array.from(document.querySelectorAll('[data-direct-download]'));
+  if (!links.length) return;
+
+  const versionEls = Array.from(document.querySelectorAll('[data-release-version]'));
+  const filenameEls = Array.from(document.querySelectorAll('[data-release-filename]'));
+
+  let activeRelease = { ...FALLBACK };
+
+  function applyRelease(info) {
+    if (!info || !info.url) return;
+    activeRelease = info;
+    links.forEach((link) => {
+      link.href = info.url;
+      if (info.fileName) link.setAttribute('download', info.fileName);
+    });
+    if (info.version) {
+      versionEls.forEach((el) => { el.textContent = info.version; });
+    }
+    if (info.fileName) {
+      filenameEls.forEach((el) => { el.textContent = info.fileName; });
+    }
+  }
+
+  function readCache() {
+    try {
+      const raw = sessionStorage.getItem(CACHE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && parsed.url && (Date.now() - (parsed.savedAt || 0)) < CACHE_TTL_MS) {
+        return parsed;
+      }
+    } catch (_) {}
+    return null;
+  }
+
+  function writeCache(info) {
+    try {
+      sessionStorage.setItem(CACHE_KEY, JSON.stringify({ ...info, savedAt: Date.now() }));
+    } catch (_) {}
+  }
+
+  async function resolveLatestRelease() {
+    const cached = readCache();
+    if (cached) {
+      applyRelease(cached);
+      return cached;
+    }
+    try {
+      const res = await fetch(`https://api.github.com/repos/${REPO}/releases/latest`, {
+        headers: { Accept: 'application/vnd.github+json' },
+      });
+      if (!res.ok) return activeRelease;
+      const data = await res.json();
+      const assets = Array.isArray(data?.assets) ? data.assets : [];
+      const exe = assets.find((a) => /\.exe$/i.test(a.name) && /setup/i.test(a.name))
+        || assets.find((a) => /\.exe$/i.test(a.name));
+      if (exe && exe.browser_download_url) {
+        const rawTag = String(data.tag_name || FALLBACK.version).trim();
+        const info = {
+          version: rawTag.startsWith('v') ? rawTag : `v${rawTag}`,
+          fileName: exe.name || FALLBACK.fileName,
+          url: exe.browser_download_url,
+        };
+        applyRelease(info);
+        writeCache(info);
+        return info;
+      }
+    } catch (_) {}
+    return activeRelease;
+  }
+
+  const readyPromise = resolveLatestRelease();
+
+  links.forEach((link) => {
+    link.addEventListener('click', (e) => {
+      e.preventDefault();
+      if (link.dataset.downloading === '1') return;
+      link.dataset.downloading = '1';
+      const originalHtml = link.innerHTML;
+      link.innerHTML = 'Iniciando descarga… <span aria-hidden="true">↓</span>';
+
+      // Wait briefly if latest release lookup is still in flight, then trigger silent file download
+      const timeout = new Promise((resolve) => setTimeout(() => resolve(activeRelease), 1200));
+      Promise.race([readyPromise, timeout]).then((info) => {
+        const target = info && info.url ? info : activeRelease;
+        const a = document.createElement('a');
+        a.href = target.url;
+        if (target.fileName) a.download = target.fileName;
+        a.style.display = 'none';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+
+        setTimeout(() => {
+          link.innerHTML = originalHtml;
+          delete link.dataset.downloading;
+        }, 2200);
+      });
+    });
+  });
+})();
