@@ -695,6 +695,14 @@
   background: #fff;
 }
 
+.discover-specs-compact {
+  grid-column: span 5;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
 .spec-badges {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -741,7 +749,8 @@
 
   .discover-reactions,
   .discover-menu,
-  .discover-specs {
+  .discover-specs,
+  .discover-specs-compact {
     grid-column: span 12;
   }
 }
@@ -784,3 +793,41 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* ── Minimalist Spacing Polish (compact, breathable Bento blocks) ────────── */
+.hero {
+  padding-bottom: 24px;
+}
+
+.section-pad {
+  padding-top: 52px;
+  padding-bottom: 52px;
+}
+
+.privacy-visual {
+  min-height: 310px;
+}
+
+.privacy-points article {
+  min-height: 138px;
+  padding: 18px 20px;
+}
+
+.install-steps {
+  grid-auto-rows: minmax(156px, auto);
+}
+
+.install-step {
+  min-height: 156px;
+  padding: 20px;
+}
+
+.install-step .step-top {
+  margin-bottom: 14px;
+}
+
+.faq-cat {
+  height: 126px;
+  margin-top: 10px;
+}
+
