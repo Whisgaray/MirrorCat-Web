@@ -831,3 +831,52 @@
   margin-top: 10px;
 }
 
+/* ── Topbar PayPal Donation Pill & Guaranteed Active Donation State ──────── */
+.nav .nav-donate {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 10px 14px;
+  border: 1px solid #e9d7b0;
+  border-radius: 11px;
+  background: #fff8e9;
+  color: #705536;
+  font: 700 11.5px var(--sans);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 160ms ease, background 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.nav .nav-donate span {
+  color: #c27d62;
+  font-size: 13px;
+  transition: transform 160ms ease;
+}
+
+.nav .nav-donate:hover {
+  color: #5b4328;
+  background: #fff1d4;
+  border-color: #dec28a;
+  box-shadow: 0 6px 14px rgba(154, 118, 34, 0.14);
+  transform: translateY(-1px);
+}
+
+.nav .nav-donate:hover span {
+  transform: scale(1.16);
+}
+
+.coming-banner .donation-pill {
+  cursor: pointer !important;
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+@media (max-width: 760px) {
+  .nav .nav-donate {
+    margin-top: 6px;
+    padding: 12px 14px;
+  }
+}
+
+
